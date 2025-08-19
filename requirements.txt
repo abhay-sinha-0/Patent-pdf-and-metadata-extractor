@@ -1,0 +1,2 @@
+pdfminer.six>=20221105
+pandas>=2.0.0

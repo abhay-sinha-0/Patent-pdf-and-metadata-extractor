@@ -1,0 +1,6 @@
+Abstract: A method and system for improving widget alignment in conveyor assemblies. 
+Application No.: IN2023/012345
+Publication: WO 2024/123456 A1
+IPC: B65G 15/00
+Assignee: ACME Robotics Pvt. Ltd.
+2024-05-12

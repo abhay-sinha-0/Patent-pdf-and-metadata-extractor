@@ -1,0 +1,4 @@
+file,title,abstract,publication_numbers,application_numbers,dates_found,ipc_cpc_codes,assignee
+sample_abstract1.txt,Widget alignment system,A system aligns widgets on a moving conveyor using sensors and actuators.,WO 2024/123456 A1,IN2023/012345,2024-05-12; 2023-02-11,B65G 15/00,ACME Robotics Pvt. Ltd.
+sample_abstract2.txt,Conveyor vision alignment,Computer vision guides alignment of items on a belt to reduce error.,EP 2025 123001 A1,IN2024/045678,2025-01-07; 2024-03-21,B65G 37/02; G06T 7/00,VisionBelt Labs
+sample_abstract3.txt,Robotic arm gripper,A gripper with compliant pads improves handling of fragile components.,US 2024 009876 A1,US2023/998877,2024-09-09; 2023-11-10,B25J 9/10,Robohand Inc.
